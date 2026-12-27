@@ -19,7 +19,7 @@ Skills involved:
 - Containerization: Docker
 - Deployment: Google Cloud Platform
 
-Be mindful to use clear image/video to test the model. As I removed all pre & post processing, the model might struggle to locate you. I attached some test videos from myself.
+Be mindful to use clear image/video to test the model. As I removed all pre & post processing, the model might struggle to locate you. Below are test images of me walking.
 
 Let's take a look at the front view of me walking.
 
@@ -33,9 +33,9 @@ Let's take a look at the front view of me walking.
 </div>
 <div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/walking-front-inf.png" title="walking side inf image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/walking-front-inf.png" title="side-view inference of the walking image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Model estimates z coordinate as well, so I can look at model's prediction of how my walking pose looks like from side view.
+    Model estimates z coordinate as well, so I can look at the model's prediction of what my walking pose looks like from the side.
 </div>
