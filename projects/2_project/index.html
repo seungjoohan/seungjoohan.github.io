@@ -126,8 +126,7 @@
           </header>
 
           <article>
-            <p>As people say how universal the vision transformers are, I am trying the pose estimation model with the vision transformer.
-I first started finetuning with DinoV2 backbone provided by Meta AI, but I am trying to add different transformers as well - FastViT by Apple implemented and more coming! Currently the model performances are not there to compare with CNN based pose models, but I’ll keep going. I’ve also integrated custom Low Rank Adaptation(LoRA) models to optimizie finetuning.</p>
+            <p>I wanted to see how far general-purpose vision transformers can go as backbones for human pose estimation. I started with DINOv2 from Meta AI and added FastViT from Apple, with custom heads that predict 2D keypoint heatmaps and a z coordinate for each of 24 keypoints. To make fine-tuning cheaper, I integrated custom Low-Rank Adaptation (LoRA) modules. The pipeline evaluates PCKh in 2D and 3D during training, exports trained models to CoreML, and includes a SwiftUI test app and a latency benchmark for on-device inference. The models do not yet match CNN-based pose models, and closing that gap is the ongoing work.</p>
 
 <p>Skills involved:</p>
 <ul>
