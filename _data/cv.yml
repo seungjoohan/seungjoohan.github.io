@@ -11,11 +11,21 @@
 - title: Professional Experience
   type: time_table
   contents:
+    - institution: Whim Studio
+      title: Founding Engineer
+      year: May 2026 - Present
+      description:
+        - Extended report-generation agents to use personal data from connected email, calendar, and document services, enabling users to generate personalized reports without manually checking each service.
+        - Built persistent, user-editable agent memory that reuses preferences across conversations, reducing the need for users to repeat personal context in each new chat.
+        - Accelerated on-device webpage translation using a low-latency translation mode and incremental DOM updates, reducing Japanese-to-English translation time from 34.4s to 2.6s on a ~1,500-character test page.
+        - Developed an MCP-accessible decision-history retrieval system for coding agents, combining exact, fuzzy, and semantic matching to recover previous decisions and rejected approaches.
+        - Optimized pgvector-backed workspace conversation search by resolving a PostgreSQL query-plan regression, reducing p95 latency from 8.25s to 1.79s on a 224-query evaluation.
+        - Built a frozen-test-set evaluation for workspace search and validated a contextual-retrieval upgrade before rollout.
     - institution: ViFive
       title: Data Scientist
       year: Aug 2022 - May 2025
       description:
-        - Led clinical AI validation study with Stanford Medicine, demonstrating vision AI-based ROM measurement accuracy comparable to gold-standard goniometry. Results published in the Journal of Medical Artificial Intelligence (2024).
+        - Led engineering for a clinical validation study with Stanford Medicine that found strong associations between AI-based ROM measurements and goniometry (Journal of Medical Artificial Intelligence, 2024).
         - Improved 3D pose estimation accuracy through a custom self-attention module while maintaining on-device latency requirements for real-time iOS deployment.
         - Designed and implemented perspective-agnostic pose system that internally normalizes user orientation, eliminating camera setup requirements and achieving usability improvement in beta testing.
         - Enhanced a Random Forest pose classification model accuracy by applying advanced feature engineering techniques, boosting reliability of clinical assessment predictions.
@@ -32,7 +42,7 @@
       year: Jun 2020 - Aug 2020
       description:
         - Automated KPI dashboard for leadership using Google Suite tools (BigQuery, Looker, and Google Sheets), reducing reporting time.
-        - Performed SQL-based data analysis and reporting for leadership, reducing reporting time.
+        - Performed SQL-based data analysis and reporting for leadership.
 - title: Education
   type: time_table
   contents:
@@ -53,7 +63,7 @@
     - name: Machine Learning
       value: scikit-learn, pytorch, Tensorflow
     - name: Programming
-      value: Python, SQL(PostgreSQL, bigQuery), NoSQL(MongoDB, Firesbase)
+      value: Python, SQL(PostgreSQL, bigQuery), NoSQL(MongoDB, Firebase)
     - name: Data Analysis
       value: numpy, pandas, matplotlib, seaborn, plotly
     - name: Cloud Platform & Infrastructure
